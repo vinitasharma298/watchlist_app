@@ -1,7 +1,4 @@
-# watclist App (Flutter + BLoC)
-
-A new Flutter project.
-
+# Watchlist App (Flutter + BLoC)
 ## Overview
 
 This project is a stock watchlist application built using Flutter.
